@@ -25,7 +25,6 @@ val versionDirectory = layout.buildDirectory.dir("version")
 
 repositories {
     mavenCentral()
-    maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
     google()
 }
 
@@ -57,7 +56,7 @@ dependencies {
     implementation("com.github.pgreze:kotlin-process:$kotlinProcessVersion")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:$kotlinxSerializationVersion")
     implementation("media.kamel:kamel-image-default:$kamelVersion")
-    implementation("br.com.devsrsouza.compose.icons.jetbrains:feather:1.0.0")
+    implementation("com.github.joaocsousa:feather:2.1.0")
     implementation("io.github.oshai:kotlin-logging-jvm:8.0.7")
     implementation("org.slf4j:slf4j-simple:2.0.20")
     implementation("dev.dirs:directories:26")
