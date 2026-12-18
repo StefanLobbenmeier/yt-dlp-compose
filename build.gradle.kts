@@ -34,7 +34,7 @@ sourceSets { main { output.dir(versionDirectory) } }
 
 dependencies {
     val ktorVersion = "3.6.1"
-    val kotestVersion = "6.2.7"
+    val kotestVersion = "6.3.0"
     val kotlinProcessVersion = "1.5.1"
     val kotlinxSerializationVersion = "1.13.0"
     val kamelVersion = "1.0.9"
